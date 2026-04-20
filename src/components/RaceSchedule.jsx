@@ -88,7 +88,7 @@ export default function RaceSchedule() {
                     </li>
                     {pageNumbers.map(number => (
                         <li key={number} className="page-item">
-                            <a onClick={() => paginate(number)} href="#!" className="page-link">
+                            <a onClick={() => paginate(number)} href="#!"     className={`page-link ${currentPage === number ? 'active' : ''}`}>
                                 {number}
                             </a>
                         </li>

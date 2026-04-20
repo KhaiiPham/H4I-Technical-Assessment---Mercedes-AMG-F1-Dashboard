@@ -176,6 +176,11 @@ body {
   cursor: not-allowed;
 }
 
+.page-link.active {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
 .LapTimes {
   font-family: 'ImportedFonts', sans-serif;
   background-color: #1A1B20;
